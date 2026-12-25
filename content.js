@@ -8,7 +8,7 @@ window.GIFT = {
 
 okay, so i've been trying to write this for a while, and honestly, i'm not really sure where to start. i have so many things i want to tell you, but whenever i actually sit down to write them, i end up overthinking every sentence. i don't want this to sound like some ridiculously perfect love letter, because that's not really me. i just want to tell you how i feel, in my own words, and hopefully do a decent job of explaining just how much you mean to me.
 
-nine months, Rocío. that's actually crazy when i think about it. nine months of us being together, getting to know each other, making memories, laughing at stupid things, playing games, watching things together, and doing all the little things that have become part of our relationship. i know nine months might not sound like an incredibly long time to some people, but to me, there's so much attached to it. there's so much i've gotten to experience with you, and so much that i'm genuinely happy i got to experience.
+nine months. that's crazy when i think about it. nine months of us being together, getting to know each other, making memories, laughing at stupid things, playing games, watching things together, and doing all the little things that have become part of our relationship. i know nine months might not sound like an incredibly long time to some people, but to me, there's so much attached to it. there's so much i've gotten to experience with you, and so much that i'm genuinely happy i got to experience.
 
 sometimes i think about how different my days would look if we had never met. i wouldn't have you to tell all my random thoughts to, i wouldn't have someone to send stupid things to, and i wouldn't have all these little memories that i can look back on and smile about. it's weird to think about, actually. you went from being someone i was getting to know to someone i genuinely can't imagine my everyday life without.
 
@@ -18,7 +18,7 @@ one of my favourite things about being with you is how comfortable i feel around
 
 i love playing games with you, watching things together, staying up late, and all those conversations that somehow go on much longer than either of us probably intended. i love our little jokes and the things that only we would understand. even when we're not doing anything particularly exciting, i still enjoy having you around. i don't think you realize how much i appreciate being able to share those moments with you.
 
-and obviously, i love you. like, a lot. probably an unreasonable amount, actually. xd
+and obviously, i love you. like, a lot. an unreasonable amount, actually xd
 
 i love how funny you are. i love your personality, your interests, your creativity, and the way you can get me interested in things just by telling me about them. i love learning little things about you that i didn't know before. i love hearing about your day, what you've been doing, what you're thinking about, and whatever random thing you decide to tell me. even if it's something you think is completely unimportant, i still want to hear it.
 
@@ -164,9 +164,9 @@ i love youuu. ♡`
       audio: "audio/miss-me.mp3",
       text: `heyyyy baby.
 
-so you miss me, huh? :3
+so you miss meeeee, huh? :3
 
-well, unfortunately for you, i also happen to miss you an absolutely ridiculous amount. i wish i could just reach through the screen and give you a hug right now. honestly, sometimes i think about how silly it is that someone can be such a huge part of your everyday life while being so far away. i can't just walk over to you, knock on your door, steal a kiss, or randomly show up with something for you. i can't sit beside you while you're doing your own thing, and i can't bother you in person when i feel like being annoying.
+well, unfortunately for you, i also happen to miss you an absolutely ridiculous amount. i really wish i could just reach through the screen and give you a hug right now. honestly, sometimes i think about how silly it is that someone can be such a huge part of your everyday life while being so far away. i can't just walk over to you, knock on your door, steal a kiss, or randomly show up with something for you. i can't sit beside you while you're doing your own thing, and i can't bother you in person when i feel like being annoying.
 
 and i really, really wish i could.
 
@@ -188,7 +188,7 @@ i love you so much, amorcita. i miss you, too. and i can't wait for all the litt
 
 now go give yourself a hug for me. it's not quite the same, but it's something. :c
 
-mwah. ♡`
+aaaaamwah. ♡`
     },
     {
       title: "open when you need a reminder",
